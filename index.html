@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINAL — Captação e Remarketing para Delivery</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0a0a0a;
+      color: #f0f0f0;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 24px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #1e1e1e;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: #fff;
+    }
+
+    .logo span {
+      color: #22c55e;
+    }
+
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      font-size: 14px;
+      margin-left: 28px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover { color: #fff; }
+
+    .hero {
+      max-width: 760px;
+      margin: 100px auto 80px;
+      padding: 0 40px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #16a34a22;
+      color: #22c55e;
+      border: 1px solid #22c55e44;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 14px;
+      margin-bottom: 24px;
+      letter-spacing: 0.04em;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -1px;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    h1 em {
+      font-style: normal;
+      color: #22c55e;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #aaa;
+      max-width: 580px;
+      margin: 0 auto 40px;
+    }
+
+    .cta-group {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: #22c55e;
+      color: #0a0a0a;
+    }
+
+    .btn-primary:hover { background: #16a34a; }
+
+    .btn-secondary {
+      background: transparent;
+      color: #fff;
+      border: 1px solid #333;
+    }
+
+    .btn-secondary:hover { border-color: #555; }
+
+    .features {
+      max-width: 1000px;
+      margin: 0 auto 100px;
+      padding: 0 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111;
+      border: 1px solid #1e1e1e;
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    .card-icon {
+      font-size: 28px;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #888;
+      line-height: 1.6;
+    }
+
+    .contact {
+      max-width: 600px;
+      margin: 0 auto 80px;
+      padding: 0 40px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .contact p {
+      color: #888;
+      margin-bottom: 28px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #ccc;
+      font-size: 15px;
+    }
+
+    .contact-item a {
+      color: #22c55e;
+      text-decoration: none;
+    }
+
+    .contact-item a:hover { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid #1e1e1e;
+      padding: 32px 40px;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .footer-name {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 6px;
+    }
+
+    .footer-cnpj {
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 6px;
+    }
+
+    .footer-address {
+      font-size: 12px;
+      color: #444;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 20px 24px; }
+      .hero { padding: 0 24px; margin-top: 60px; }
+      .features { padding: 0 24px; }
+      .contact { padding: 0 24px; }
+      footer { padding: 24px; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">SINAL<span>.</span></div>
+    <nav>
+      <a href="#solucao">Solução</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="badge">Captação & Remarketing para Delivery</div>
+    <h1>Transforme clientes do iFood em <em>sua base própria</em></h1>
+    <p>
+      Sistema completo de captação de leads e remarketing via WhatsApp para lanchonetes e restaurantes. Desenvolvido por Yuri Marcio Gomes Rocha Desenvolvimento de Software LTDA.
+    </p>
+    <div class="cta-group">
+      <a href="https://wa.me/5598984600505" class="btn btn-primary">Falar no WhatsApp</a>
+      <a href="#solucao" class="btn btn-secondary">Saiba mais</a>
+    </div>
+  </section>
+
+  <section class="features" id="solucao">
+    <div class="card">
+      <div class="card-icon">📲</div>
+      <h3>Captação via WhatsApp</h3>
+      <p>Panfletos e raspadinhas com QR code inseridos nas embalagens de delivery convertem clientes do iFood em leads próprios no WhatsApp.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🤖</div>
+      <h3>Bot de pedidos automatizado</h3>
+      <p>Cardápio interativo via WhatsApp com carrossel de produtos, seleção de adicionais e confirmação de pedido sem intervenção humana.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📣</div>
+      <h3>Remarketing recorrente</h3>
+      <p>Disparos semanais automáticos para a base de clientes captados, reativando pedidos sem depender de plataformas de terceiros.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📊</div>
+      <h3>Painel de gestão SINAL</h3>
+      <p>Dashboard com kanban de pedidos, métricas de conversão, abandono de carrinho e área de marketing self-service integrada ao Meta Ads.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🎯</div>
+      <h3>Campanhas de tráfego pago</h3>
+      <p>Criação e gestão de campanhas no Meta Ads dentro de raio geográfico de 20–40km da loja, com flyer criado por IA incluso nos planos Pro e Business.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔧</div>
+      <h3>Onboarding estruturado</h3>
+      <p>Programa de 4 reuniões em 45 dias com entrega de materiais físicos, configuração completa do sistema e treinamento da equipe.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <h2>Entre em contato</h2>
+    <p>Fale diretamente com nossa equipe para saber como o SINAL pode funcionar para o seu restaurante.</p>
+    <div class="contact-info">
+      <div class="contact-item">
+        <span>📱</span>
+        <a href="https://wa.me/5598984600505">(98) 98984-600505</a>
+      </div>
+      <div class="contact-item">
+        <span>✉️</span>
+        <a href="mailto:yurigomesdds@gmail.com">yurigomesdds@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p class="footer-name">Yuri Marcio Gomes Rocha Desenvolvimento de Software LTDA</p>
+      <p class="footer-cnpj">CNPJ: 52.607.271/0001-03</p>
+      <p class="footer-address">Avenida Paulista, 1106, Sala 01, Andar 16 — São Paulo, SP — CEP 01310-914</p>
+    </div>
+  </footer>
+
+</body>
+</html>
